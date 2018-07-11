@@ -12,4 +12,6 @@
 
 方法：add Watermark,generateImg,getPdfTemplateByFormId,sealContract,generatePdf,getStorageUrlById
 getPdfTemplateByFormId：
-add Watermark:
+根据表单id,合同号查询
+
+addWatermark:给文件加水印，文件读取文件，拿到二进制数据写在一个新的文件里面，读取水印，写在另一个文件里面PDFGenerateServiceImpl#addWaterMark
